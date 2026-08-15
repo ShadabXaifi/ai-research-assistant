@@ -1,0 +1,37 @@
+
+# ==============================
+# Multi-Agent AI System
+# ==============================
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+
+# LLM Providers
+langchain-groq
+langchain-google-genai
+google-genai
+
+# Web Search
+tavily-python
+
+# Web Scraping / HTTP
+beautifulsoup4
+requests
+html5lib
+
+# Data Validation
+pydantic
+
+# Tokenization
+tiktoken
+
+# Environment Variables
+python-dotenv
+
+# Terminal / CLI
+rich
+
+# Frontend / Web UI
+streamlit
